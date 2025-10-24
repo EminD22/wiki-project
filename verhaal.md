@@ -1,7 +1,7 @@
 # VERHAAL
 
 ## HOOFDLIJN
-Niko Bellic arriveert in Liberty City na te zijn overgehaald door zijn neef Roman, die beweerde een rijk leven te leiden. Al snel ontdekt Niko dat Roman diep in de schulden zit en wordt hij gedwongen de criminele onderwereld in te gaan om beide hoofden boven water te houden.
+Het verhaal begint met Niko Bellic die arriveert in Liberty City na te zijn overgehaald door zijn neef Roman, die beweerde een rijk leven te leiden. Al snel ontdekt Niko dat Roman diep in de schulden zit en wordt hij gedwongen de criminele onderwereld in te gaan om beide hoofden boven water te houden.
 
 ## THEMA'S
 De American Dream - De realiteit versus de belofte
