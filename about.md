@@ -1,0 +1,2 @@
+# OVER MIJ
+Ik ben Muhammed Emin Denizoglu, een 19-jarige student aan de hoge school. In mijn vrije tijd game ik af en toe eens en 1 van mijn favoriete games ooit. Ik heb heel erg goeie herrineringen aan deze game van toen ik nog jong was en dit heeft me ook geïnspireerd om deze wiki te maken.
